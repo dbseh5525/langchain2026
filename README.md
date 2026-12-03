@@ -72,7 +72,7 @@ START → contextualize(후속 질문 풀기) → classify ─┬─ 패치노�
 ## 5. 실행 방법
 
 ```bash
-git clone (저장소 주소) && cd (저장소 폴더)/slack_bot
+git clone https://github.com/dbseh5525/langchain2026.git && cd langchain2026/slack_bot
 python -m venv venv
 venv\Scripts\Activate.ps1                # Git Bash: source venv/Scripts/activate
 pip install -r requirements.txt          # 맨 위 공용 requirements.txt 까지 함께 설치됨
