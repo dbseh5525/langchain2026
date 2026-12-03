@@ -1,0 +1,12 @@
+# 키 · 토큰 (절대 커밋 금지) — .env.example 만 올린다
+.env
+.env.*
+!.env.example
+
+# 다시 만들 수 있는 것
+venv/
+__pycache__/
+.langgraph_api/
+slack_bot/index_my/
+slack_bot/index_pdf/
+slack_bot/notes.json
